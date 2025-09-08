@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		167B2C152DC6D6DE0049C707 /* XCAAQI in Frameworks */ = {isa = PBXBuildFile; productRef = 167B2C142DC6D6DE0049C707 /* XCAAQI */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		167B2BD92DC6C6210049C707 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,20 +33,42 @@
 		167B2BE22DC6C6210049C707 /* HunterHack25UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HunterHack25UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		167B2C012DC6C8450049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				HunterHack25Tests/HunterHack25Tests.swift,
+				HunterHack25UITests/HunterHack25UITests.swift,
+				HunterHack25UITests/HunterHack25UITestsLaunchTests.swift,
+			);
+			target = 167B2BC72DC6C6200049C707 /* HunterHack25 */;
+		};
+		167B2C022DC6C8450049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25Tests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				HunterHack25Tests/HunterHack25Tests.swift,
+			);
+			target = 167B2BD72DC6C6210049C707 /* HunterHack25Tests */;
+		};
+		167B2C082DC6C8480049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25UITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				HunterHack25UITests/HunterHack25UITests.swift,
+				HunterHack25UITests/HunterHack25UITestsLaunchTests.swift,
+			);
+			target = 167B2BE12DC6C6210049C707 /* HunterHack25UITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		167B2BCA2DC6C6200049C707 /* HunterHack25 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				167B2C012DC6C8450049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25" target */,
+				167B2C022DC6C8450049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25Tests" target */,
+				167B2C082DC6C8480049C707 /* Exceptions for "HunterHack25" folder in "HunterHack25UITests" target */,
+			);
 			path = HunterHack25;
-			sourceTree = "<group>";
-		};
-		167B2BDB2DC6C6210049C707 /* HunterHack25Tests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HunterHack25Tests;
-			sourceTree = "<group>";
-		};
-		167B2BE52DC6C6210049C707 /* HunterHack25UITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = HunterHack25UITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +78,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				167B2C152DC6D6DE0049C707 /* XCAAQI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -76,8 +103,7 @@
 			isa = PBXGroup;
 			children = (
 				167B2BCA2DC6C6200049C707 /* HunterHack25 */,
-				167B2BDB2DC6C6210049C707 /* HunterHack25Tests */,
-				167B2BE52DC6C6210049C707 /* HunterHack25UITests */,
+				167B2C0F2DC6D5F60049C707 /* Frameworks */,
 				167B2BC92DC6C6200049C707 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -92,6 +118,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		167B2C0F2DC6D5F60049C707 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -101,7 +134,6 @@
 			buildPhases = (
 				167B2BC42DC6C6200049C707 /* Sources */,
 				167B2BC52DC6C6200049C707 /* Frameworks */,
-				167B2BC62DC6C6200049C707 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -112,6 +144,7 @@
 			);
 			name = HunterHack25;
 			packageProductDependencies = (
+				167B2C142DC6D6DE0049C707 /* XCAAQI */,
 			);
 			productName = HunterHack25;
 			productReference = 167B2BC82DC6C6200049C707 /* HunterHack25.app */;
@@ -129,9 +162,6 @@
 			);
 			dependencies = (
 				167B2BDA2DC6C6210049C707 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				167B2BDB2DC6C6210049C707 /* HunterHack25Tests */,
 			);
 			name = HunterHack25Tests;
 			packageProductDependencies = (
@@ -153,9 +183,6 @@
 			dependencies = (
 				167B2BE42DC6C6210049C707 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				167B2BE52DC6C6210049C707 /* HunterHack25UITests */,
-			);
 			name = HunterHack25UITests;
 			packageProductDependencies = (
 			);
@@ -170,6 +197,9 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
+				KnownAssetTags = (
+					New,
+				);
 				LastSwiftUpdateCheck = 1610;
 				LastUpgradeCheck = 1610;
 				TargetAttributes = {
@@ -195,6 +225,9 @@
 			);
 			mainGroup = 167B2BBF2DC6C6200049C707;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				167B2C132DC6D6DE0049C707 /* XCRemoteSwiftPackageReference "XCAAQI" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 167B2BC92DC6C6200049C707 /* Products */;
 			projectDirPath = "";
@@ -208,13 +241,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		167B2BC62DC6C6200049C707 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		167B2BD62DC6C6210049C707 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -552,6 +578,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		167B2C132DC6D6DE0049C707 /* XCRemoteSwiftPackageReference "XCAAQI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/alfianlosari/XCAAQI";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		167B2C142DC6D6DE0049C707 /* XCAAQI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 167B2C132DC6D6DE0049C707 /* XCRemoteSwiftPackageReference "XCAAQI" */;
+			productName = XCAAQI;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 167B2BC02DC6C6200049C707 /* Project object */;
 }
